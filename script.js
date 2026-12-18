@@ -57,7 +57,9 @@ let mediaData = [
     { id: 'm6', type: 'oth', title: 'Plastic pollution', src: 'Previous.html', locked: true },
     { id: 'm19', type: 'oth', title: 'Vos ', src: 'Vos.PDF',locked: true },
     { id: 'm20', type: 'oth', title: 'NOC', src: 'NOC.PDF', locked: true },
-    { id: 'm21', type: 'oth', title: 'NET ', src: 'Idea.PDF',locked: true }
+    { id: 'm21', type: 'oth', title: 'NET ', src: 'Idea.PDF',locked: true },
+    { id: 'm22', type: 'oth', title: 'Mobility district evaluation pitchdeck(PDF)', src: 'District_Evaluation_pitchdeck.PDF', locked: true },
+    { id: 'm23', type: 'oth', title: 'Mobility district evaluation pitchdeck(ppt)', src: 'District_Evaluation_pitchdeck.pptx', locked: true }
     
 ];
 
