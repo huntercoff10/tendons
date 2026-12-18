@@ -53,8 +53,6 @@ let mediaData = [
     { id: 'm22', type: 'oth', title: 'Mobility district evaluation pitchdeck(PDF)', src: 'District_Evaluation_pitchdeck.PDF', locked: true },
     { id: 'm23', type: 'oth', title: 'Mobility district evaluation pitchdeck(ppt)', src: 'District_Evaluation_pitchdeck.ppt', locked: true }
     
-    ', locked: true }
-    
   
 ];
 
