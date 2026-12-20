@@ -41,7 +41,7 @@ let mediaData = [
     { id: 'm1', type: 'img', title: 'Plastic pollution', src: '1.jpg', locked: false },
     { id: 'm15', type: 'img', title: 'Plastic pollution', src: '11.jpg', locked: false },
     { id: 'm16', type: 'img', title: 'Plastic pollution', src: '12.jpg', locked: false },
-    { id: 'm17', type: 'img', title: 'Plastic pollution', src: '13.jpg', locked: true },
+    { id: 'm17', type: 'img', title: 'Plastic pollution', src: '13.jpg', locked: false },
     { id: 'm18', type: 'img', title: 'Plastic pollution', src: '14.jpg', locked: false },
     { id: 'm2', type: 'img', title: 'Plastic pollution', src: '9.jpg', locked: false },
     { id: 'm3', type: 'img', title: 'Plastic pollution ', src: '2.jpg' , locked: false },
