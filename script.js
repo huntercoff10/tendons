@@ -38,28 +38,28 @@ let pendingMediaAction = null; // To store action if user tries to interact whil
 // ------------------ HARDCODED EMBEDDED DATA ------------------
 // Link your local storage files in the 'src' parameter here.
 let mediaData = [
-    { id: 'm1', type: 'img', title: 'Plastic pollution', src: '1.jpg', locked: true },
-    { id: 'm15', type: 'img', title: 'Plastic pollution', src: '11.jpg', locked: true },
-    { id: 'm16', type: 'img', title: 'Plastic pollution', src: '12.jpg', locked: true },
+    { id: 'm1', type: 'img', title: 'Plastic pollution', src: '1.jpg', locked: false },
+    { id: 'm15', type: 'img', title: 'Plastic pollution', src: '11.jpg', locked: false },
+    { id: 'm16', type: 'img', title: 'Plastic pollution', src: '12.jpg', locked: false },
     { id: 'm17', type: 'img', title: 'Plastic pollution', src: '13.jpg', locked: true },
-    { id: 'm18', type: 'img', title: 'Plastic pollution', src: '14.jpg', locked: true },
-    { id: 'm2', type: 'img', title: 'Plastic pollution', src: '9.jpg', locked: true },
-    { id: 'm3', type: 'img', title: 'Plastic pollution ', src: '2.jpg' , locked: true },
-    { id: 'm5', type: 'img', title: 'Plastic pollution ', src: '10.jpg', locked: true },
-    { id: 'm7', type: 'img', title: 'Plastic pollution', src: '3.jpg' ,locked: true },
-    { id: 'm8', type: 'img', title: 'Plastic pollution ', src: '4.jpg',locked: true },
-    { id: 'm10', type: 'img', title: 'Plastic pollution ', src: '5.jpg',locked: true },
-    { id: 'm11', type: 'img', title: 'Plastic pollution ', src: '6.jpg',locked: true },
-    { id: 'm12', type: 'img', title: 'Plastic pollution ', src: '7.jpg',locked: true },
-    { id: 'm13', type: 'img', title: 'Plastic pollution ', src: '8.jpg',locked: true },
-    { id: 'm9', type: 'oth', title: 'Format,docx ', src: 'NOC Format.docx',locked: true },
-    { id: 'm14', type: 'vid', title: 'Plastic pollution ', src: '2.mp4',locked: true },
-    { id: 'm6', type: 'oth', title: 'Plastic pollution', src: 'Previous.html', locked: true },
-    { id: 'm19', type: 'oth', title: 'Vos ', src: 'Vos.PDF',locked: true },
-    { id: 'm20', type: 'oth', title: 'NOC', src: 'NOC.PDF', locked: true },
-    { id: 'm21', type: 'oth', title: 'NET ', src: 'Idea.PDF',locked: true },
-    { id: 'm22', type: 'oth', title: 'Mobility district evaluation pitchdeck(PDF)', src: 'District_Evaluation_pitchdeck.PDF', locked: true },
-    { id: 'm23', type: 'oth', title: 'Mobility district evaluation pitchdeck(ppt)', src: 'District_Evaluation_pitchdeck.pptx', locked: true }
+    { id: 'm18', type: 'img', title: 'Plastic pollution', src: '14.jpg', locked: false },
+    { id: 'm2', type: 'img', title: 'Plastic pollution', src: '9.jpg', locked: false },
+    { id: 'm3', type: 'img', title: 'Plastic pollution ', src: '2.jpg' , locked: false },
+    { id: 'm5', type: 'img', title: 'Plastic pollution ', src: '10.jpg', locked: false },
+    { id: 'm7', type: 'img', title: 'Plastic pollution', src: '3.jpg' ,locked: false },
+    { id: 'm8', type: 'img', title: 'Plastic pollution ', src: '4.jpg',locked: false },
+    { id: 'm10', type: 'img', title: 'Plastic pollution ', src: '5.jpg',locked: false },
+    { id: 'm11', type: 'img', title: 'Plastic pollution ', src: '6.jpg',locked: false },
+    { id: 'm12', type: 'img', title: 'Plastic pollution ', src: '7.jpg',locked: false },
+    { id: 'm13', type: 'img', title: 'Plastic pollution ', src: '8.jpg',locked: false },
+    { id: 'm9', type: 'oth', title: 'Format,docx ', src: 'NOC Format.docx',locked: false },
+    { id: 'm14', type: 'vid', title: 'Plastic pollution ', src: '2.mp4',locked: false },
+    { id: 'm6', type: 'oth', title: 'Plastic pollution', src: 'Previous.html', locked: false },
+    { id: 'm19', type: 'oth', title: 'Vos ', src: 'Vos.PDF',locked: false },
+    { id: 'm20', type: 'oth', title: 'NOC', src: 'NOC.PDF', locked: false },
+    { id: 'm21', type: 'oth', title: 'NET ', src: 'Idea.PDF',locked: false },
+    { id: 'm22', type: 'oth', title: 'Mobility district evaluation pitchdeck(PDF)', src: 'District_Evaluation_pitchdeck.PDF', locked: false },
+    { id: 'm23', type: 'oth', title: 'Mobility district evaluation pitchdeck(ppt)', src: 'District_Evaluation_pitchdeck.pptx', locked: false }
     
 ];
 
@@ -68,7 +68,7 @@ let teamData = [
     { id: 2, name: "Muhammed Sinan P.S", institution: "TTVHSS", age: 14, role: "Member" }
 ];
 
-let relayEmail ="Will be available soon" ;
+let relayEmail ="huntercoff10@gmail.com" ;
 
 // ------------------ UI NAVIGATION ------------------
 function toggleCurtain(slideUp) {
